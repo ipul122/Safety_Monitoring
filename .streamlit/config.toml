@@ -1,0 +1,35 @@
+# Tampilan aplikasi Safety Monitoring.
+# Konsep: halaman terang hangat, sidebar gelap, aksen oranye keselamatan.
+
+[theme]
+base = "light"
+primaryColor = "#C2410C"
+backgroundColor = "#F5F3EE"
+secondaryBackgroundColor = "#ECE8DF"
+textColor = "#1A1D24"
+borderColor = "#DDD7CB"
+linkColor = "#C2410C"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+metricValueFontWeight = 700
+greenColor = "#15803D"
+redColor = "#DC2626"
+orangeColor = "#B45309"
+chartCategoricalColors = ["#15803D", "#B45309", "#DC2626", "#1A1D24", "#C2410C"]
+
+[theme.sidebar]
+backgroundColor = "#151922"
+secondaryBackgroundColor = "#232A38"
+textColor = "#ECE9E2"
+borderColor = "#323A4B"
+primaryColor = "#F26B1D"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

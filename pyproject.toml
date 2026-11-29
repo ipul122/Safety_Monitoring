@@ -15,7 +15,9 @@ dependencies = [
     "opencv-python (>=5.1.0.95,<6.0.0.0)",
     "imageio-ffmpeg (>=0.8.1,<0.9.0)",
     "onnxruntime (>=1.32.0,<2.0.0)",
-    "onnx (>=1.23.2,<2.0.0)"
+    "onnx (>=1.23.2,<2.0.0)",
+    "pandas (>=3.1.1,<4.0.0)",
+    "altair (>=6.3.0,<7.0.0)"
 ]
 
 [tool.poetry]

@@ -16,3 +16,5 @@ imageio-ffmpeg  # membawa ffmpeg untuk membuat video H.264 + suara
 pillow
 numpy
 opencv-python
+pandas  # laporan CSV
+altair  # grafik linimasa kepatuhan

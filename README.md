@@ -27,19 +27,22 @@
 
 ## ✨ Fitur
 
+**👷 Analisis per pekerja**
+- Helm dan rompi dihubungkan ke pekerja yang memakainya.
+- Setiap pekerja diberi status: **Lengkap**, **Tidak lengkap**, atau **Perlu dicek** (APD belum terlihat jelas).
+- Contoh: 4 pekerja, 4 helm, 2 vest, 2 no-vest → *"2 dari 4 pekerja tidak memakai APD lengkap"*.
+- Tingkat kepatuhan (%) dan jumlah objek Helm, Vest, Person, Tanpa helm, Tanpa vest.
+
 **📷 Mode Gambar**
-- Unggah foto sendiri atau pakai gambar contoh.
-- Foto asli dan hasil deteksi tampil berdampingan.
+- Galeri gambar contoh atau unggah foto sendiri.
+- Tab hasil deteksi, perbandingan sebelum–sesudah, dan gambar asli.
+- Unduh gambar hasil dan **laporan CSV** per pekerja.
 
 **🎬 Mode Video**
-- Pilih video contoh atau unggah video sendiri.
-- Hasilnya diputar mulus **beserta suara**, dan bisa diunduh.
-- Menampilkan **detik ke berapa** pelanggaran terjadi (tanpa helm atau tanpa rompi).
-
-**⚙️ Mudah diatur**
-- Tingkat keyakinan (*confidence*) bisa digeser sesuai kebutuhan.
-- Setiap orang diberi status, contohnya `helm OK | tanpa vest`.
-- Jumlah **Helm**, **Vest**, dan **Person** dihitung otomatis.
+- Pratinjau langsung selama video diproses.
+- Hasil diputar mulus **beserta suara** dan bisa diunduh.
+- **Daftar insiden** pelanggaran dengan gambar bukti dan tombol untuk melompat ke momennya.
+- **Linimasa kepatuhan** per detik dan laporan CSV per detik.
 
 Warna kotak: 🟥 helm · 🟨 orang · 🟦 rompi · 🟧 tanpa helm · 🟪 tanpa rompi
 
@@ -135,7 +138,15 @@ Aplikasi terbuka di `http://localhost:8501`.
 
 ```text
 Safety_Monitoring/
-├── app.py                 # Aplikasi Streamlit
+├── app.py                 # Aplikasi Streamlit (menyusun halaman)
+├── safety_app/
+│   ├── config.py          # Pengaturan, warna, dan path
+│   ├── detection.py       # Memuat model dan mendeteksi objek
+│   ├── analysis.py        # Menilai kelengkapan APD tiap pekerja
+│   ├── drawing.py         # Menggambar kotak dan label
+│   ├── video.py           # Memproses video, insiden, dan laporan per detik
+│   └── ui.py              # Tampilan (CSS dan komponen)
+├── .streamlit/config.toml # Tema aplikasi
 ├── images/                # Gambar contoh
 ├── videos/                # Video contoh
 ├── docs/                  # Gambar untuk dokumentasi
